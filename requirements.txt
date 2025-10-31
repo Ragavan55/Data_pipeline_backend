@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pandas
+aiofiles
+sqlalchemy
+alembic
+pydantic
+langdetect
+python-dotenv
+numpy
+scikit-learn
+sentence-transformers
+jinja2
+reportlab
